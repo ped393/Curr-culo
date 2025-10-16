@@ -1,0 +1,15 @@
+h1{text-align: center;
+border-style: double;
+border-color: rgb(0, 0, 0);
+}
+ul{font-size: 200%;
+}
+h2{color:  red;
+font-size: 250%}
+body{background-color: rgb(48, 199, 199);}
+h4{font-size: 150%;
+text-align: center;
+border-color:rgb(red, green, blue) ;
+border-style: dotted;
+}
+h5{font-size: 250%;}
